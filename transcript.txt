@@ -1,0 +1,210 @@
+
+[00:00:00.000 --> 00:00:05.000]   A very less companies have been able to create their own models, right, that availability of data.
+[00:00:05.000 --> 00:00:08.000]   I wanted to introduce you to the term 'tools'.
+[00:00:08.000 --> 00:00:14.000]   But the core part is pure that GPT can answer questions, it cannot perform any task other than answering.
+[00:00:14.000 --> 00:00:15.000]   Yes.
+[00:00:15.000 --> 00:00:17.000]   Have you heard of the term 'natural language processing'?
+[00:00:17.000 --> 00:00:21.000]   GPT is able to take a decision that this tool is to be called.
+[00:00:21.000 --> 00:00:22.000]   Very cool.
+[00:00:22.000 --> 00:00:24.000]   That application cannot write the good answer.
+[00:00:24.000 --> 00:00:27.000]   This tool plus MLM itself is called agent.
+[00:00:27.000 --> 00:00:28.000]   Now is your test test.
+[00:00:29.000 --> 00:00:30.000]   Hello Bapa.
+[00:00:30.000 --> 00:00:31.000]   Hello Bache.
+[00:00:31.000 --> 00:00:33.000]   You use stand jeopardy on a daily basis, right?
+[00:00:33.000 --> 00:00:35.000]   Yes, definitely I use.
+[00:00:35.000 --> 00:00:37.000]   Internally what does stand jeopardy use?
+[00:00:37.000 --> 00:00:41.000]   What I understand so far is that basically it is a trained model.
+[00:00:41.000 --> 00:00:42.000]   Correct.
+[00:00:42.000 --> 00:00:44.000]   So, it is a large language model.
+[00:00:44.000 --> 00:00:46.000]   That may be the technical term.
+[00:00:46.000 --> 00:00:47.000]   Okay.
+[00:00:47.000 --> 00:00:52.000]   But as a layman it takes training and gives us the answers based on the data which it analyzes and gives back to us.
+[00:00:52.000 --> 00:00:55.000]   So, stand jeopardy uses the model called GPT.
+[00:00:55.000 --> 00:00:57.000]   GPT is the model's name.
+[00:00:57.000 --> 00:00:58.000]   Okay.
+[00:00:58.000 --> 00:01:00.000]   So, like this Google has Gemini.
+[00:01:00.000 --> 00:01:01.000]   Gemini.
+[00:01:01.000 --> 00:01:02.000]   There is a deep seek model.
+[00:01:02.000 --> 00:01:03.000]   Yes.
+[00:01:03.000 --> 00:01:04.000]   There are different large language models.
+[00:01:04.000 --> 00:01:05.000]   Definitely.
+[00:01:05.000 --> 00:01:06.000]   Data trained.
+[00:01:06.000 --> 00:01:07.000]   Okay.
+[00:01:07.000 --> 00:01:08.000]   Based on some data.
+[00:01:08.000 --> 00:01:09.000]   Okay.
+[00:01:09.000 --> 00:01:10.000]   What are they good at?
+[00:01:10.000 --> 00:01:11.000]   We ask some question and it answers.
+[00:01:11.000 --> 00:01:12.000]   Definitely.
+[00:01:12.000 --> 00:01:13.000]   Yes.
+[00:01:13.000 --> 00:01:14.000]   Yes.
+[00:01:14.000 --> 00:01:15.000]   Okay.
+[00:01:15.000 --> 00:01:16.000]   Now let me ask some questions to see how much understanding you have.
+[00:01:16.000 --> 00:01:17.000]   Okay.
+[00:01:17.000 --> 00:01:18.000]   So, they were trained using some data.
+[00:01:18.000 --> 00:01:19.000]   Yes.
+[00:01:19.000 --> 00:01:20.000]   Yes.
+[00:01:20.000 --> 00:01:21.000]   Yes.
+[00:01:21.000 --> 00:01:22.000]   So, suppose a model was trained in 2023.
+[00:01:22.000 --> 00:01:26.000]   Will it have information that is like happening right now, current news?
+[00:01:26.000 --> 00:01:27.000]   I don't think so.
+[00:01:27.000 --> 00:01:28.000]   No, right.
+[00:01:28.000 --> 00:01:31.000]   Because it has information only till that day.
+[00:01:31.000 --> 00:01:33.000]   So, it was trained on a particular day.
+[00:01:33.000 --> 00:01:35.000]   But unless it is getting continuously trained.
+[00:01:35.000 --> 00:01:36.000]   Correct.
+[00:01:36.000 --> 00:01:37.000]   So, and that is not easy.
+[00:01:37.000 --> 00:01:40.000]   That is why very less companies have been able to create their own models, right.
+[00:01:40.000 --> 00:01:41.000]   Yeah.
+[00:01:41.000 --> 00:01:46.000]   Because it takes a lot of computation, a lot of power to be able to train these models.
+[00:01:46.000 --> 00:01:47.000]   Okay.
+[00:01:47.000 --> 00:01:50.000]   That is why there are so limited number of LLMs right now.
+[00:01:50.000 --> 00:01:52.000]   LLMs is large language model.
+[00:01:52.000 --> 00:01:54.000]   So, just to make it further clear.
+[00:01:54.000 --> 00:01:56.000]   Why do you think large language models came now?
+[00:01:56.000 --> 00:01:59.000]   So, they take behind it like there is something called neural networks we learned.
+[00:01:59.000 --> 00:02:01.000]   Yeah, you have explained to me.
+[00:02:01.000 --> 00:02:02.000]   Yes.
+[00:02:02.000 --> 00:02:04.000]   So, that has been here since decades.
+[00:02:04.000 --> 00:02:05.000]   Okay.
+[00:02:05.000 --> 00:02:06.000]   Okay.
+[00:02:06.000 --> 00:02:08.000]   But large language models became famous in the last few years only.
+[00:02:08.000 --> 00:02:09.000]   Like.
+[00:02:09.000 --> 00:02:11.000]   Last few years or last two, three years?
+[00:02:11.000 --> 00:02:12.000]   Yes.
+[00:02:12.000 --> 00:02:13.000]   Why?
+[00:02:13.000 --> 00:02:14.000]   Why do you think so?
+[00:02:14.000 --> 00:02:15.000]   I don't have answer for this.
+[00:02:15.000 --> 00:02:16.000]   So, there are two reasons.
+[00:02:16.000 --> 00:02:17.000]   Okay.
+[00:02:17.000 --> 00:02:21.000]   One is that you I just said we need a lot of computational power.
+[00:02:21.000 --> 00:02:22.000]   Yes.
+[00:02:22.000 --> 00:02:23.000]   Right.
+[00:02:23.000 --> 00:02:26.000]   For that computational power was not present earlier.
+[00:02:26.000 --> 00:02:27.000]   Okay.
+[00:02:27.000 --> 00:02:30.000]   That is why N media became so famous now because it made that chips.
+[00:02:30.000 --> 00:02:31.000]   Chips.
+[00:02:31.000 --> 00:02:32.000]   Right.
+[00:02:32.000 --> 00:02:33.000]   Because of which it was possible to train them.
+[00:02:33.000 --> 00:02:35.000]   The computational power became really very strong.
+[00:02:35.000 --> 00:02:36.000]   Correct.
+[00:02:36.000 --> 00:02:37.000]   Okay.
+[00:02:37.000 --> 00:02:39.000]   So, second reason was that availability of data.
+[00:02:39.000 --> 00:02:42.000]   To be able to understand patterns to that much level.
+[00:02:42.000 --> 00:02:43.000]   Okay.
+[00:02:43.000 --> 00:02:45.000]   So, much of data should be present.
+[00:02:45.000 --> 00:02:46.000]   Okay.
+[00:02:46.000 --> 00:02:47.000]   So, now that.
+[00:02:47.000 --> 00:02:49.000]   But data was always present in some form or another.
+[00:02:49.000 --> 00:02:53.000]   But because of social media it became like and web in general.
+[00:02:53.000 --> 00:02:54.000]   Right.
+[00:02:54.000 --> 00:02:55.000]   It became so much availability.
+[00:02:55.000 --> 00:02:56.000]   It's so much.
+[00:02:56.000 --> 00:02:59.000]   So, big data and like lots and lots of data.
+[00:02:59.000 --> 00:03:01.000]   Plus secondly the computational power.
+[00:03:01.000 --> 00:03:02.000]   Okay.
+[00:03:02.000 --> 00:03:03.000]   Okay.
+[00:03:03.000 --> 00:03:06.000]   And there are also like some specific white papers came in 2017.
+[00:03:06.000 --> 00:03:07.000]   But we are not going to.
+[00:03:07.000 --> 00:03:09.000]   It is really very fast.
+[00:03:09.000 --> 00:03:10.000]   Yes.
+[00:03:10.000 --> 00:03:11.000]   Yes.
+[00:03:11.000 --> 00:03:12.000]   Definitely.
+[00:03:12.000 --> 00:03:15.000]   So, you understand that it is good that when we ask some question it answers.
+[00:03:15.000 --> 00:03:16.000]   Yes.
+[00:03:16.000 --> 00:03:17.000]   Right.
+[00:03:17.000 --> 00:03:18.000]   That is all that it does.
+[00:03:18.000 --> 00:03:19.000]   Yes.
+[00:03:19.000 --> 00:03:20.000]   So, there is this understanding logic.
+[00:03:20.000 --> 00:03:24.000]   And it suggests also or sometimes it asks also do you want it in this form or that form?
+[00:03:24.000 --> 00:03:25.000]   Yeah.
+[00:03:25.000 --> 00:03:27.000]   But that logic is char-gippity logic.
+[00:03:27.000 --> 00:03:30.000]   So, char-gippity is an application that you are using.
+[00:03:30.000 --> 00:03:31.000]   Okay.
+[00:03:31.000 --> 00:03:32.000]   Okay.
+[00:03:32.000 --> 00:03:35.000]   It's like there is a UI that you are interacting with.
+[00:03:35.000 --> 00:03:36.000]   Yeah.
+[00:03:36.000 --> 00:03:38.000]   So, it can add some extra features.
+[00:03:38.000 --> 00:03:39.000]   Right.
+[00:03:39.000 --> 00:03:40.000]   So, that, okay.
+[00:03:40.000 --> 00:03:43.000]   Do you like maybe it wants to take, it wants to take your feedback.
+[00:03:43.000 --> 00:03:45.000]   So, it will show you two responses.
+[00:03:45.000 --> 00:03:46.000]   Okay.
+[00:03:46.000 --> 00:03:49.000]   So, the large language model in general will do this that we will ask a question.
+[00:03:49.000 --> 00:03:50.000]   It will respond.
+[00:03:50.000 --> 00:03:51.000]   It will respond.
+[00:03:51.000 --> 00:03:52.000]   Okay.
+[00:03:52.000 --> 00:03:53.000]   Right.
+[00:03:53.000 --> 00:03:55.000]   Even in char-gippity you must have seen there are different models that are available.
+[00:03:55.000 --> 00:03:56.000]   Like there is TPT-3, TPT-4.
+[00:03:56.000 --> 00:03:57.000]   Oh, that's right.
+[00:03:57.000 --> 00:03:58.000]   Yes.
+[00:03:58.000 --> 00:03:59.000]   Like that, right.
+[00:03:59.000 --> 00:04:00.000]   So, these are different.
+[00:04:00.000 --> 00:04:01.000]   These are the versions basically.
+[00:04:01.000 --> 00:04:02.000]   Yes.
+[00:04:02.000 --> 00:04:03.000]   Yes.
+[00:04:03.000 --> 00:04:04.000]   Correct.
+[00:04:04.000 --> 00:04:05.000]   No.
+[00:04:05.000 --> 00:04:06.000]   No.
+[00:04:06.000 --> 00:04:07.000]   No.
+[00:04:07.000 --> 00:04:08.000]   No.
+[00:04:08.000 --> 00:04:09.000]   No.
+[00:04:09.000 --> 00:04:10.000]   Let me be very fine.
+[00:04:10.000 --> 00:04:11.000]   I am not using the professional version.
+[00:04:11.000 --> 00:04:12.000]   I am using the free version only.
+[00:04:12.000 --> 00:04:13.000]   Which is okay.
+[00:04:13.000 --> 00:04:14.000]   Which is fine.
+[00:04:14.000 --> 00:04:15.000]   Okay.
+[00:04:15.000 --> 00:04:17.000]   Now, when you use char-gippity what do you do?
+[00:04:17.000 --> 00:04:18.000]   You generate some text.
+[00:04:18.000 --> 00:04:20.000]   Suppose you want to mail someone.
+[00:04:20.000 --> 00:04:21.000]   Yeah.
+[00:04:21.000 --> 00:04:22.000]   So, what do you do?
+[00:04:22.000 --> 00:04:23.000]   You ask char-gippity to write the mail.
+[00:04:23.000 --> 00:04:24.000]   mail.
+[00:04:24.000 --> 00:04:25.000]   Okay.
+[00:04:25.000 --> 00:04:26.000]   Then you copy and then you go to your gmail.
+[00:04:26.000 --> 00:04:27.000]   You paste it.
+[00:04:27.000 --> 00:04:28.000]   That's right.
+[00:04:28.000 --> 00:04:29.000]   And then you send it.
+[00:04:29.000 --> 00:04:30.000]   Yes.
+[00:04:30.000 --> 00:04:31.000]   Correct.
+[00:04:31.000 --> 00:04:33.000]   Similarly, suppose you are into stocks.
+[00:04:33.000 --> 00:04:34.000]   Okay.
+[00:04:34.000 --> 00:04:36.000]   So, you ask char-gippity to recommend me some stocks.
+[00:04:36.000 --> 00:04:38.000]   Yeah, it recommends.
+[00:04:38.000 --> 00:04:44.000]   But then what it does is, it gives some reference to some research houses.
+[00:04:44.000 --> 00:04:47.000]   It is not giving its own decision.
+[00:04:47.000 --> 00:04:48.000]   Correct.
+[00:04:48.000 --> 00:04:53.000]   Based on the, based on the various research houses, it gives the data.
+[00:04:53.000 --> 00:04:54.000]   Yes.
+[00:04:54.000 --> 00:05:00.000]   But in the end, after it gets you some recommendation, after that you have to go and sell out by the stock.
+[00:05:00.000 --> 00:05:01.000]   Definitely.
+[00:05:01.000 --> 00:05:02.000]   Definitely.
+[00:05:02.000 --> 00:05:03.000]   Does it do for you?
+[00:05:03.000 --> 00:05:04.000]   No.
+[00:05:04.000 --> 00:05:05.000]   It can't perform the action.
+[00:05:05.000 --> 00:05:06.000]   That is my entire point.
+[00:05:06.000 --> 00:05:07.000]   Yeah.
+[00:05:07.000 --> 00:05:08.000]   Can it send mail?
+[00:05:08.000 --> 00:05:09.000]   No.
+[00:05:09.000 --> 00:05:11.000]   Can it buy your sell stocks?
+[00:05:11.000 --> 00:05:12.000]   No.
+[00:05:12.000 --> 00:05:14.000]   But suppose you are writing your article for newspapers.
+[00:05:14.000 --> 00:05:15.000]   You do that.
+[00:05:15.000 --> 00:05:16.000]   Yeah, I do.
+[00:05:16.000 --> 00:05:19.000]   So, now when you have to write an article, maybe you want to check grammar.
+[00:05:19.000 --> 00:05:20.000]   Yeah.
+[00:05:20.000 --> 00:05:21.000]   Okay.
+[00:05:21.000 --> 00:05:23.000]   You will ask char-gippity to check grammar of phrases, sentence and a quote.
+[00:05:23.000 --> 00:05:24.000]   How do you phrase the para?
+[00:05:24.000 --> 00:05:27.000]   So, then you copy and then you paste to Google Doc.
+[00:05:27.000 --> 00:05:30.000]   Can it automatically put it to Google Doc?
+[00:05:30.000 --> 00:05:32.000]   I don't think so.
+[00:05:32.000 --> 00:05:33.000]   Right.
+[00:05:33.000 --> 00:05:35.000]   But then maybe some tools may come up one someday.
+[00:05:35.000 --> 00:05:36.000]   Very good.
+[00:05:36.000 --> 00:05:39.000]   So, the term that you are using is tool over here.
+[00:05:39.000 --> 00:05:40.000]   Yeah.
+[00:05:40.000 --> 00:05:41.000]   Right.

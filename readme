@@ -1,0 +1,15 @@
+git clone https://github.com/ggerganov/whisper.cpp
+cd whisper.cpp
+mkdir build && cd build
+cmake ..
+make
+
+search `ggml-base.en.bin` in https://huggingface.co/ggerganov/whisper.cpp/tree/main?utm_source=chatgpt.com and paste in models folder in cd whisper.cpp/models/
+
+./whisper-cli -m ../../models/ggml-base.en.bin -f ../../../audio.mp3 > ../../../transcript.txt
+
+
+
+
+2. convert audio.m4a to audio.mp3
+`ffmpeg -i audio.m4a audio.mp3`
